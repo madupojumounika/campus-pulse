@@ -1,34 +1,41 @@
-# CampusPulse
+# 🍽️ CampusPulse
 
-A full-stack campus food ordering, group-split, and kitchen operations web application built with Flask, SQLite, scikit-learn, and vanilla JavaScript.
+A full-stack campus food ordering, group-split, and kitchen operations web app built with **Flask**, **SQLite**, **scikit-learn**, and **vanilla JavaScript**.
 
-## Features
+🔗 **Live Demo:** [https://campus-pulse-mavp.onrender.com/](https://campus-pulse-mavp.onrender.com/)
 
-- **Public Storefront & Live Video Hero**: Browse campus kitchens, category carousels, specials, and full dish menus with Veg/Non-veg filtering before signing in.
-- **Student Ordering**: Instant ("Right away") or scheduled class-break pre-orders, live cart steppers, 4-digit delivery OTPs, and monthly loyalty coupons (`SAVE10`, `SAVE25`, `FREEDEL`, `LOYAL15`).
-- **Group Orders & Splits**: Create a shared hostel group cart with an invite code, track progress toward the 10% group discount (`₹400+`), and calculate equal splits automatically.
-- **MealPass & Surplus Drops**: Daily, Weekly, and Monthly zero-fee MealPass plans, live campus food polls, and time-limited discounted surplus food boxes.
-- **AI Food Assistant**: Optional Groq-powered natural-language menu search and pre-order draft builder (`/api/agent`).
-- **Kitchen Partner Studio**: Live order queue (`Placed -> Accepted -> Preparing -> Ready -> Completed`), OTP handoff verification, Random Forest demand forecasting, menu price/stock controls, and surplus publishing.
-- **College Admin Console**: Campus activity overview, live announcements, and date-filtered CSV order exports (`/api/report.csv`).
+---
 
-## Project Structure
+## ✨ Features
+
+- 🏪 **Storefront & Menus:** Browse 6 campus kitchens, filter Veg/Non-veg, and explore dish categories before signing in.
+- 🛒 **Smart Ordering:** Order right away or pre-order for class breaks with 4-digit delivery OTPs and monthly coupons (`SAVE10`, `SAVE25`, `FREEDEL`, `LOYAL15`).
+- 👥 **Group Orders & Splits:** Share an invite code to unlock 10% off orders `₹400+` with automatic equal splits.
+- 🎟️ **MealPass & Surplus Drops:** Daily/Weekly/Monthly zero-fee MealPass plans, campus polls, and discounted surplus boxes.
+- 🤖 **AI Food Assistant:** Optional Groq-powered natural-language menu search and pre-order draft builder (`/api/agent`).
+- 👨‍🍳 **Kitchen Studio:** Live order queue, OTP verification, Random Forest demand forecasting, price/stock controls, and surplus publishing.
+- 🛠️ **Admin & Cloud:** Campus announcements, CSV exports (`/api/report.csv`), and optional AWS S3 image/backup storage (`/api/backup`).
+
+---
+
+## 🗂️ Project Structure
 
 ```text
 campuspulse_backend/
-├── server.py           # Flask REST API, auth, SQLite persistence, ML forecast, Groq adapter
-├── campuspulse.html    # Responsive storefront, styles, media reel, and client views
-├── sync.js             # API client, session state, modals, and live polling
+├── server.py           # Flask API, auth, SQLite storage, ML forecast, Groq & S3 adapters
+├── campuspulse.html    # Storefront UI, styles, and client views
+├── sync.js             # API client, session handling, modals, and live polling
 ├── test_server.py      # Pytest integration suite
-├── requirements.txt    # Python dependencies (flask, scikit-learn, pytest)
+├── requirements.txt    # Python dependencies
 ├── .env.example        # Environment variable template
-├── .gitignore          # Git exclusions (.env, .venv, *.db, caches)
-└── images/menu/        # Local food photography and vector assets
+└── images/menu/        # Local food photos and SVG assets
 ```
 
-## Quick Start
+---
 
-### WSL / Linux / macOS
+## 🚀 Quick Start
+
+### 🐧 WSL / Linux / macOS
 
 ```bash
 python3 -m venv .venv
@@ -37,7 +44,7 @@ pip install -r requirements.txt
 python server.py
 ```
 
-### Windows PowerShell
+### 🪟 Windows PowerShell
 
 ```powershell
 python -m venv .venv
@@ -48,24 +55,35 @@ python server.py
 
 Open **http://127.0.0.1:5000** in your browser.
 
-## Environment Variables
+---
 
-Set variables in your shell before running `python server.py` (see `.env.example`):
+## ⚙️ Environment Variables
+
+Copy `.env.example` to `.env` and configure as needed:
 
 | Variable | Default | Description |
 |---|---|---|
-| `HOST` | `127.0.0.1` | Bind address (`DEMO_PASSWORD` is required if changed from `127.0.0.1`) |
-| `DEMO_PASSWORD` | `demo123` | Seeded password for local demo accounts |
-| `GROQ_API_KEY` | — | Optional API key from `console.groq.com` to enable Ask AI |
+| `HOST` | `127.0.0.1` | Bind address (`DEMO_PASSWORD` required if exposed publicly) |
+| `DEMO_PASSWORD` | `demo123` | Password for seeded demo accounts |
+| `GROQ_API_KEY` | — | Optional Groq API key to enable Ask AI |
 | `AGENT_MODEL` | `openai/gpt-oss-20b` | Optional Groq model override |
+| `S3_BUCKET` | — | Optional AWS S3 bucket for images, CSV archives & DB backups |
+| `AWS_REGION` | `ap-south-1` | AWS region when `S3_BUCKET` is set |
+| `TRUST_PROXY` | `0` | Set to `1` behind a reverse proxy |
 
-## Seeded Accounts
+---
 
-- **Students**: `student1`, `student2`
-- **Kitchens**: `restaurant` (Annapurna Mess), `rollpoint`, `biryani`, `slice`, `wokstop`, `sweetsip`
-- **Admin**: `admin`
+## 🔐 Demo Accounts
 
-## Running Tests
+Default password: `demo123` (unless `DEMO_PASSWORD` is set)
+
+- 🎓 **Students:** `student1`, `student2`
+- 🍳 **Kitchens:** `restaurant`, `rollpoint`, `biryani`, `slice`, `wokstop`, `sweetsip`
+- 🏛️ **Admin:** `admin`
+
+---
+
+## 🧪 Running Tests
 
 ```bash
 pytest
