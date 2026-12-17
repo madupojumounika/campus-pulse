@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#f7fbf4"/>
+      <stop offset="100%" stop-color="#dcecd5"/>
+    </radialGradient>
+    <radialGradient id="bowl" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="75%" stop-color="#f1f1f1"/>
+      <stop offset="100%" stop-color="#cfd6cc"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#2b4c24" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <circle cx="300" cy="215" r="158" fill="url(#bowl)" filter="url(#sh)"/>
+  <circle cx="300" cy="215" r="138" fill="#faf8f3"/>
+  <g>
+    <rect x="200" y="135" width="46" height="46" rx="10" fill="#ffb703" transform="rotate(14 223 158)"/>
+    <rect x="242" y="122" width="42" height="42" rx="10" fill="#fcbf49" transform="rotate(-10 263 143)"/>
+    <circle cx="332" cy="158" r="34" fill="#8ac926"/>
+    <circle cx="332" cy="158" r="26" fill="#b5e48c"/>
+    <circle cx="332" cy="158" r="10" fill="#f2f7e4"/>
+    <polygon points="188,225 256,195 245,275" fill="#ff4d6d"/>
+    <polygon points="278,245 362,218 338,298" fill="#ff595e"/>
+    <path d="M292 178 C292 152 330 152 330 178 C330 202 311 215 311 215 C311 215 292 202 292 178 Z" fill="#e63946"/>
+    <path d="M352 210 C352 184 390 184 390 210 C390 234 371 247 371 247 C371 247 352 234 352 210 Z" fill="#e63946"/>
+    <circle cx="246" cy="200" r="13" fill="#3a0ca3"/>
+    <circle cx="268" cy="212" r="12" fill="#4361ee"/>
+    <circle cx="235" cy="224" r="11" fill="#3a0ca3"/>
+    <circle cx="315" cy="260" r="12" fill="#4361ee"/>
+    <circle cx="275" cy="175" r="5" fill="#d90429"/>
+    <circle cx="290" cy="190" r="5" fill="#d90429"/>
+    <circle cx="342" cy="265" r="5" fill="#d90429"/>
+    <path d="M295 225 Q315 190 342 205 Q325 232 295 225 Z" fill="#2b9348"/>
+    <path d="M285 215 Q265 186 248 205 Q268 225 285 215 Z" fill="#55a630"/>
+  </g>
+</svg>

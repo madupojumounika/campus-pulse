@@ -1,0 +1,15 @@
+[Unit]
+Description=CampusPulse Gunicorn Service
+After=network.target
+
+[Service]
+User=ubuntu
+Group=www-data
+WorkingDirectory=/home/ubuntu/campuspulse_backend
+EnvironmentFile=/etc/campuspulse.env
+ExecStart=/home/ubuntu/campuspulse_backend/.venv/bin/gunicorn -w 1 --threads 8 -k gthread -b 127.0.0.1:5000 --timeout 60 --access-logfile - --error-logfile - wsgi:app
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

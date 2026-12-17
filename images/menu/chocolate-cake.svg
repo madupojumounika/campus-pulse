@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#2c1d18"/>
+      <stop offset="100%" stop-color="#100907"/>
+    </radialGradient>
+    <radialGradient id="plate" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="75%" stop-color="#ece8e4"/>
+      <stop offset="100%" stop-color="#c9c2ba"/>
+    </radialGradient>
+    <linearGradient id="sponge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4e2618"/>
+      <stop offset="100%" stop-color="#2a1109"/>
+    </linearGradient>
+    <linearGradient id="ganache" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5d2d1a"/>
+      <stop offset="50%" stop-color="#30130a"/>
+      <stop offset="100%" stop-color="#1b0904"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="272" rx="205" ry="96" fill="url(#plate)" filter="url(#sh)"/>
+  <ellipse cx="300" cy="268" rx="168" ry="74" fill="none" stroke="#ddd5cc" stroke-width="2"/>
+  <g filter="url(#sh)">
+    <polygon points="185,182 395,126 420,248 205,296" fill="url(#sponge)"/>
+    <polygon points="185,182 395,126 365,98 168,154" fill="url(#ganache)"/>
+    <polygon points="168,154 185,182 205,296 172,262" fill="#230d06"/>
+    <path d="M192 214 L402 158 L406 172 L195 228 Z" fill="#6b341f"/>
+    <path d="M199 252 L412 196 L415 210 L202 266 Z" fill="#6b341f"/>
+    <path d="M185 182 Q215 190 225 220 Q235 185 268 176 Q290 198 300 226 Q314 176 355 154 Q375 182 385 168 L395 126 Z" fill="url(#ganache)"/>
+  </g>
+  <path d="M235 140 Q275 122 330 112" stroke="#9e5a3b" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <circle cx="345" cy="128" r="14" fill="#c81d25"/>
+  <ellipse cx="340" cy="123" rx="4" ry="2.5" fill="#fff" opacity="0.6"/>
+  <path d="M352 115 Q368 100 374 114 Q362 120 352 115 Z" fill="#3a8f41"/>
+  <path d="M140 280 Q210 315 290 302" stroke="#30130a" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7"/>
+</svg>

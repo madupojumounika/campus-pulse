@@ -1,0 +1,6 @@
+flask
+scikit-learn
+pytest
+gunicorn
+boto3
+python-dotenv
